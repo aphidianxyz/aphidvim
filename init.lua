@@ -24,4 +24,4 @@ end
 -- other configs
 require("core.options")
 require("plugins.colorscheme")
--- require("plugins.lualine")
+require("plugins.lualine")
