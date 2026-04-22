@@ -4,7 +4,7 @@ vim.g.mapleader = " "
 -- plugins
 vim.pack.add({
 
-    { src = 'https://github.com/nvim-treesitter/nvim-treesitter', lazy = false, build = ':TSUpdate' },
+    { src = 'https://github.com/nvim-treesitter/nvim-treesitter', build = ':TSUpdate' },
 
     { src = 'https://github.com/ribru17/bamboo.nvim' },
 
@@ -16,18 +16,33 @@ vim.pack.add({
 
 })
 
--- cleanup plugins that are not defined above
-local inactive = vim.iter(vim.pack.get())
+-- cleanup plugins that are installed on system but not defined above
+local inactive_plugins = vim.iter(vim.pack.get())
  :filter(function(x) return not x.active end)
  :map(function(x) return x.spec.name end)
  :totable()
 
-if next(inactive) ~= nil then
-    vim.pack.del(inactive)
+if next(inactive_plugins) ~= nil then
+    vim.pack.del(inactive_plugins)
+end
+
+-- autoload helper fn
+local function load_config_dir(dir)
+    -- $CONFIG/nvim/lua/[dir]
+    local config_dir_path = vim.fn.stdpath("config") .. "/lua/" .. dir
+
+    if vim.fn.isdirectory(config_dir_path) == 0 then
+        return
+    end
+
+    local configs = vim.fn.globpath(config_dir_path, "*.lua", false, true)
+
+    for _, config in ipairs(configs) do
+        local config_name = vim.fn.fnamemodify(config, ":t:r")
+        require(dir .. "." .. config_name)
+    end
 end
 
 -- configs
-require("core.options")
-require("plugins.colorscheme")
-require("plugins.lualine")
-require("plugins.bufferline")
+load_config_dir("core")
+load_config_dir("plugins")
