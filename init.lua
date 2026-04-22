@@ -3,7 +3,6 @@ vim.g.mapleader = " "
 
 -- plugins
 vim.pack.add({
-
     { src = 'https://github.com/nvim-treesitter/nvim-treesitter', build = ':TSUpdate' },
 
     { src = 'https://github.com/ribru17/bamboo.nvim' },
@@ -12,8 +11,9 @@ vim.pack.add({
     { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
     { src = 'https://github.com/nvim-lualine/lualine.nvim' },
 
-    { src = 'https://github.com/akinsho/bufferline.nvim', tag = '*' },
+    { src = 'https://github.com/nvim-treesitter/nvim-treesitter-context' },
 
+    { src = 'https://github.com/akinsho/bufferline.nvim', tag = '*' },
 })
 
 -- cleanup plugins that are installed on system but not defined above
