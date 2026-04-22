@@ -18,9 +18,9 @@ vim.pack.add({
 
 -- cleanup plugins that are installed on system but not defined above
 local inactive_plugins = vim.iter(vim.pack.get())
- :filter(function(x) return not x.active end)
- :map(function(x) return x.spec.name end)
- :totable()
+    :filter(function(x) return not x.active end)
+    :map(function(x) return x.spec.name end)
+    :totable()
 
 if next(inactive_plugins) ~= nil then
     vim.pack.del(inactive_plugins)
