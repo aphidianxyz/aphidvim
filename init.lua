@@ -21,8 +21,11 @@ vim.pack.add({
     { src = 'https://github.com/mason-org/mason-lspconfig.nvim' },
     { src = 'https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim' },
 
-    { src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' }
+    { src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' },
 
+    -- auto-completion
+    { src = 'https://github.com/nvim-mini/mini.completion' },
+    { src = 'https://github.com/nvim-mini/mini.icons' },
 })
 
 -- cleanup plugins that are installed on system but not defined above
