@@ -28,6 +28,10 @@ vim.pack.add({
     { src = 'https://github.com/nvim-mini/mini.icons' },
 
     { src = 'https://github.com/nvim-mini/mini.clue' },
+
+    { src = 'https://github.com/lewis6991/gitsigns.nvim' },
+
+    { src = 'https://github.com/tpope/vim-fugitive' },
 })
 
 -- cleanup plugins that are installed on system but not defined above
