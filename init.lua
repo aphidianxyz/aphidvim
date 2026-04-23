@@ -26,6 +26,8 @@ vim.pack.add({
     -- auto-completion
     { src = 'https://github.com/nvim-mini/mini.completion' },
     { src = 'https://github.com/nvim-mini/mini.icons' },
+
+    { src = 'https://github.com/nvim-mini/mini.clue' },
 })
 
 -- cleanup plugins that are installed on system but not defined above
