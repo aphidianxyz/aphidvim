@@ -7,7 +7,7 @@ vim.pack.add({
 
     { src = 'https://github.com/ribru17/bamboo.nvim' },
 
-    -- needed for lualine
+    -- statusbar
     { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
     { src = 'https://github.com/nvim-lualine/lualine.nvim' },
 
@@ -20,6 +20,9 @@ vim.pack.add({
     { src = 'https://github.com/mason-org/mason.nvim' },
     { src = 'https://github.com/mason-org/mason-lspconfig.nvim' },
     { src = 'https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim' },
+
+    { src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' }
+
 })
 
 -- cleanup plugins that are installed on system but not defined above
