@@ -13,7 +13,7 @@ vim.pack.add({
     { src = 'https://github.com/ribru17/bamboo.nvim' },
 
     -- statusbar
-    { src = 'https://github.com/nvim-tree/nvim-web-devicons' }, -- also a req. for nvim-tree
+    -- { src = 'https://github.com/nvim-tree/nvim-web-devicons' }, -- also a req. for nvim-tree
     { src = 'https://github.com/nvim-lualine/lualine.nvim' },
 
     { src = 'https://github.com/nvim-treesitter/nvim-treesitter-context' },
@@ -41,9 +41,11 @@ vim.pack.add({
     { src = 'https://github.com/catgoose/nvim-colorizer.lua' },
 
     { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
-})
 
--- cleanup plugins that are installed on system but not defined above
+    -- fuzzy finder
+    { src = 'https://github.com/ibhagwan/fzf-lua' },
+
+})
 local inactive_plugins = vim.iter(vim.pack.get())
     :filter(function(x) return not x.active end)
     :map(function(x) return x.spec.name end)

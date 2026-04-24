@@ -26,7 +26,7 @@ local options = {
 	incsearch = true,
 
 	-- clipboard
-	clipboard = unamedplus,
+    clipboard = 'unnamedplus',
 
 	-- recovery files
 	swapfile = false,
