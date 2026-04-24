@@ -1,5 +1,10 @@
 -- leader
-vim.g.mapleader = " "
+vim.g.mapleader = ' '
+vim.g.localleader = ' '
+
+-- disable base file manager for nvim
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
 
 -- plugins
 vim.pack.add({
@@ -8,7 +13,7 @@ vim.pack.add({
     { src = 'https://github.com/ribru17/bamboo.nvim' },
 
     -- statusbar
-    { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
+    { src = 'https://github.com/nvim-tree/nvim-web-devicons' }, -- also a req. for nvim-tree
     { src = 'https://github.com/nvim-lualine/lualine.nvim' },
 
     { src = 'https://github.com/nvim-treesitter/nvim-treesitter-context' },
@@ -21,7 +26,7 @@ vim.pack.add({
     { src = 'https://github.com/mason-org/mason-lspconfig.nvim' },
     { src = 'https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim' },
 
-    { src = 'https://github.com/rachartier/tiny-inline-diagnostic.nvim' },
+    { src = 'https:/github.com/rachartier/tiny-inline-diagnostic.nvim' },
 
     -- auto-completion
     { src = 'https://github.com/nvim-mini/mini.completion' },
@@ -34,6 +39,8 @@ vim.pack.add({
     { src = 'https://github.com/tpope/vim-fugitive' },
 
     { src = 'https://github.com/catgoose/nvim-colorizer.lua' },
+
+    { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
 })
 
 -- cleanup plugins that are installed on system but not defined above
