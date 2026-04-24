@@ -30,6 +30,7 @@ vim.pack.add({
 
     -- auto-completion
     { src = 'https://github.com/nvim-mini/mini.completion' },
+    -- also a replacement dep for nvim-tree, and a regular dep for render-markdown
     { src = 'https://github.com/nvim-mini/mini.icons' },
 
     { src = 'https://github.com/nvim-mini/mini.clue' },
@@ -44,6 +45,9 @@ vim.pack.add({
 
     -- fuzzy finder
     { src = 'https://github.com/ibhagwan/fzf-lua' },
+
+    -- requires md+md_inline, html, latex & yaml treesitter parsers to work properly
+    { src = 'https://github.com/MeanderingProgrammer/render-markdown.nvim' },
 
 })
 local inactive_plugins = vim.iter(vim.pack.get())
